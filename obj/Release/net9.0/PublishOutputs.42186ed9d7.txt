@@ -1,0 +1,5 @@
+C:\Users\UPN\Downloads\mi-proyecto.dotnet\bin\Release\net9.0\publish\mi-proyecto.exe
+C:\Users\UPN\Downloads\mi-proyecto.dotnet\bin\Release\net9.0\publish\mi-proyecto.dll
+C:\Users\UPN\Downloads\mi-proyecto.dotnet\bin\Release\net9.0\publish\mi-proyecto.deps.json
+C:\Users\UPN\Downloads\mi-proyecto.dotnet\bin\Release\net9.0\publish\mi-proyecto.runtimeconfig.json
+C:\Users\UPN\Downloads\mi-proyecto.dotnet\bin\Release\net9.0\publish\mi-proyecto.pdb
